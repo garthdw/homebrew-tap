@@ -5,13 +5,13 @@
 class BrewChangesRs < Formula
   desc "Interactive changelog viewer for outdated Homebrew packages"
   homepage "https://github.com/garthdw/brew-changes-rs"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.0/brew-changes_0.4.0_darwin_arm64.tar.gz"
-      sha256 "100bcecec89ffc512efb7b229c0117ce585e873a03a01fda7cd23a88cdcdf9b9"
+      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.1/brew-changes_0.4.1_darwin_arm64.tar.gz"
+      sha256 "54b4322c78849742e859b235cafcead64b68a82b7f389b22abbc565971589cde"
 
       define_method(:install) do
         bin.install "brew-changes"
@@ -21,15 +21,15 @@ class BrewChangesRs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.0/brew-changes_0.4.0_linux_amd64.tar.gz"
-      sha256 "5ca6e23b430d439144513ffe21fe8d761ee49d1ef39cbd8c200385d09fe08f13"
+      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.1/brew-changes_0.4.1_linux_amd64.tar.gz"
+      sha256 "a2a48437bc7fdd99f7e88dabe630ac0c037096b53dbcbe3f7e305934fd126021"
       define_method(:install) do
         bin.install "brew-changes"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.0/brew-changes_0.4.0_linux_arm64.tar.gz"
-      sha256 "e5ef208a71eec1918ee02676f97972a2f9e8c08b2847db3ea829f95ff714e0d8"
+      url "https://github.com/garthdw/brew-changes-rs/releases/download/v0.4.1/brew-changes_0.4.1_linux_arm64.tar.gz"
+      sha256 "b3d6b17afc705b9a396220cb00f351d95176993226dd3053d1fce19c84639c9d"
       define_method(:install) do
         bin.install "brew-changes"
       end
