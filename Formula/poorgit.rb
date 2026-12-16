@@ -5,13 +5,13 @@
 class Poorgit < Formula
   desc "Terminal UI for git, ported in part from lazygit"
   homepage "https://github.com/garthdw/poorgit"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/garthdw/poorgit/releases/download/v0.2.2/poorgit_0.2.2_darwin_arm64.tar.gz"
-      sha256 "05d5760d9b7c6f1f41537ae6e973850fce8fc578e02d8e750ec24739e0882fd5"
+      url "https://github.com/garthdw/poorgit/releases/download/v0.2.3/poorgit_0.2.3_darwin_arm64.tar.gz"
+      sha256 "43630e6413b5d19b2f31cfe42801ba212847d91b96187cc2a5e621ed7d1a5b02"
 
       define_method(:install) do
         bin.install "poorgit"
@@ -22,16 +22,16 @@ class Poorgit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/poorgit/releases/download/v0.2.2/poorgit_0.2.2_linux_amd64.tar.gz"
-      sha256 "912f8a28065dabc505f2db3c07d10c056a2274f7016687bc6ad56dcb26ae7f1b"
+      url "https://github.com/garthdw/poorgit/releases/download/v0.2.3/poorgit_0.2.3_linux_amd64.tar.gz"
+      sha256 "d966942c7039127def9da9544c152187e0b266fac3515a2d1706307cf37bf43b"
       define_method(:install) do
         bin.install "poorgit"
         prefix.install "THIRD-PARTY-LICENSES"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/poorgit/releases/download/v0.2.2/poorgit_0.2.2_linux_arm64.tar.gz"
-      sha256 "0fc7b5d254728aacf97aa2cd6c4841f2b33ebd1de322707b9b923e84adf23459"
+      url "https://github.com/garthdw/poorgit/releases/download/v0.2.3/poorgit_0.2.3_linux_arm64.tar.gz"
+      sha256 "04728c6c32d58edf6797947d03aef7fa089628cdcde57188173ec4ba37407d19"
       define_method(:install) do
         bin.install "poorgit"
         prefix.install "THIRD-PARTY-LICENSES"
