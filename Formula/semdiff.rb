@@ -5,13 +5,13 @@
 class Semdiff < Formula
   desc "Diff viewer for git that shows changed functions, classes and keys"
   homepage "https://github.com/garthdw/semdiff"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT OR Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/garthdw/semdiff/releases/download/v0.4.0/semdiff_0.4.0_darwin_arm64.tar.gz"
-      sha256 "7f8b29f8ab9d57a009f5ab7c0fdc27943c24dc45689fc5e5f23a35a56abac422"
+      url "https://github.com/garthdw/semdiff/releases/download/v0.4.1/semdiff_0.4.1_darwin_arm64.tar.gz"
+      sha256 "1b2e6676ef5878379d58fbba00cae98de2934793bbea63e50dff813e7b1914d1"
 
       define_method(:install) do
         bin.install "semdiff"
@@ -22,16 +22,16 @@ class Semdiff < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/semdiff/releases/download/v0.4.0/semdiff_0.4.0_linux_amd64.tar.gz"
-      sha256 "160406580a3ec61a61320607cd744ad5151f2c7423eed102ad76337f534d1d8b"
+      url "https://github.com/garthdw/semdiff/releases/download/v0.4.1/semdiff_0.4.1_linux_amd64.tar.gz"
+      sha256 "5ba381a5dcdbb9eb5d6c06c2f240d5090902000a2d04d1357ce8120de96662bf"
       define_method(:install) do
         bin.install "semdiff"
         prefix.install "THIRD-PARTY-LICENSES"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garthdw/semdiff/releases/download/v0.4.0/semdiff_0.4.0_linux_arm64.tar.gz"
-      sha256 "e25138761c35bfc5ecd4f07fbaa5adaf762e2f93c9029cbe9d6264234377aef2"
+      url "https://github.com/garthdw/semdiff/releases/download/v0.4.1/semdiff_0.4.1_linux_arm64.tar.gz"
+      sha256 "ed035fec163d1f7c8c13c35453dadbfb3d8a86b100122f19b8fdfca32098385f"
       define_method(:install) do
         bin.install "semdiff"
         prefix.install "THIRD-PARTY-LICENSES"
