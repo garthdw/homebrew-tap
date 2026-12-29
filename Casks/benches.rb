@@ -1,6 +1,6 @@
 cask "benches" do
-  version "0.7.0"
-  sha256 "c88b0b0a3298bbba142a7885fb64272d7787422bbc4f4298cbd969a7c3830c4f"
+  version "0.8.0"
+  sha256 "183af943b3e44aea3412531f8453b71c64136a6cb131b90510924dc6a823ced3"
 
   url "https://github.com/garthdw/benches/releases/download/v#{version}/benches-v#{version}-aarch64-apple-darwin.zip"
   name "Benches"
